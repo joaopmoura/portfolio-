@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Meu Portfólio Acadêmico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Meu Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="novidades.html">Novidades</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Vamos construir pontes acadêmicas e profissionais</h3>
+                    <p>
+                    <p>Busco ativamente oportunidades profissionais e colaborações acadêmicas que demandem rigor
+                        analítico e resolução de problemas complexos. Tenho especial interesse em projetos que envolvam
+                        o desenvolvimento de sistemas de alta performance, modelagem computacional e otimização de
+                        algoritmos na área de Engenharia de Software.</p>
+                    </p>
+                    <p>Fique à vontade para usar o formulário ao lado para me enviar uma mensagem direta ou conectar-se
+                        através das minhas plataformas profissionais listadas abaixo.</p>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/joão-pedro-moura-rodrigues-aa389224a" target="_blank"
+                            class="social-btn social-linkedin">LinkedIn</a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=joaopedro904moura@gmail.com"
+                            target="_blank" class="social-btn social-email">E-mail (Gmail)</a>
+                    </div>
+
+                    <div class="contact-details">
+                        <p><strong>Instituições Acadêmicas:</strong><br>
+                            Universidade Veiga de Almeida (UVA)<br>
+                            Universidade Federal do Rio de Janeiro (UFRJ)
+                        </p>
+                        <p style="margin-top: 1rem;"><strong>E-mail:</strong><br>
+                            joaopedro904moura@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="form-wrapper">
+                    <form class="contact-form" action="#" method="POST"
+                        onsubmit="event.preventDefault(); alert('Formulário enviado com sucesso (apenas simulação).');">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail para Retorno</label>
+                            <input type="email" id="email" name="email" placeholder="nome@organizacao.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto da Mensagem</label>
+                            <input type="text" id="assunto" name="assunto"
+                                placeholder="Ex: Parceria de Pesquisa, Oportunidade" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Detalhes da Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="6"
+                                placeholder="Escreva aqui a sua mensagem detalhada..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%; margin-top: 0.5rem;">Enviar
+                            Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meu Portfólio Acadêmico. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
